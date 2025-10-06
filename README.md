@@ -23,4 +23,6 @@ pip install -e .
 ```
 
 ## Kullanım 
+```bash
 networkscan --network 192.168.137.0/24 --output (dosya).json
+```
