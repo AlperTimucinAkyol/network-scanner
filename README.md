@@ -7,7 +7,7 @@ Ağ tarama ve cihaz keşfi aracı.
 - JSON raporu çıkarır
 
 
-##data Klasör 4,5MB bir dosya
+## Data
 ```bash
 mkdir -p data
 curl -s https://standards-oui.ieee.org/oui/oui.txt > data/oui.txt
